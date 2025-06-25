@@ -17,13 +17,11 @@ Just right click the image and save the gif file to your computer.
 
 <img src="https://github.com/user-attachments/assets/1d305266-9d8a-43cd-a205-d50bf5f098af" height="150">
 <img src="https://github.com/user-attachments/assets/2178bc2e-3dd1-4507-8353-2da045c87108" height="150">
-<img src="https://github.com/user-attachments/assets/d8923020-dde1-4c8f-961b-1a27ab2959ae" height="150">
 
 <img src="https://github.com/user-attachments/assets/1d305266-9d8a-43cd-a205-d50bf5f098af" height="150">
 <img src="https://github.com/user-attachments/assets/2178bc2e-3dd1-4507-8353-2da045c87108" height="150">
 <img src="https://github.com/user-attachments/assets/d8923020-dde1-4c8f-961b-1a27ab2959ae" height="150">
 
-<img src="https://github.com/user-attachments/assets/5c59d861-2f56-44f8-bd71-9b9138df28f6" height="150">
 <img src="https://github.com/user-attachments/assets/b3c2a744-19b2-480f-806c-4ccbfd066d78" height="150">
 <img src="https://github.com/user-attachments/assets/c319a297-c1fb-4705-b956-4b530361060d" height="150">
 
